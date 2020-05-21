@@ -7,3 +7,5 @@
 🆕[Create Bee](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Create-New-Bee)
 
 📚[Language Files](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Language-Files)
+
+🌲[Biome Tags](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Biome-Tags)
