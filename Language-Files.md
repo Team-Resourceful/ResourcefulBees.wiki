@@ -1,4 +1,4 @@
-When creating custom bees your custom bees and all corresponding items and blocks will not have proper names they will look something like this `item.resourcefulbees.blaze_honeycomb`, so i'm going to teach you how to add the needed lang files to turn the long names into simple more readable names.
+When creating custom bees, your custom bees and all corresponding items and blocks will not have proper names they will look something like this `item.resourcefulbees.blaze_honeycomb`, so I'm going to teach you how to add the needed lang files to turn the long names into simple more readable names.
 ***
 First make sure you've loaded the mod once so that the necessary folders are created.
 Then go to the config directory and find the `resourcefulbees` folder and inside of there you will see 2 folders `bees` and `resources` you will need to go into the `resources` folder and you'll see a file called `pack.mcmeta` this file is needed for the loading of the language files if you do not see this file reload the mod to generate it.
