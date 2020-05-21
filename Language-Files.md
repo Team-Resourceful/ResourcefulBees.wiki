@@ -4,7 +4,7 @@ First make sure you've loaded the mod once so that the necessary folders are cre
 Then go to the config directory and find the `resourcefulbees` folder and inside of there you will see 2 folders `bees` and `resources` you will need to go into the `resources` folder and you'll see a file called `pack.mcmeta` this file is needed for the loading of the language files if you do not see this file reload the mod to generate it.
 Now that you've located the resource folder you will need to make a folder inside of the resource folder called `assets` then you'll need to create another folder called `resourcefulbees` inside of that folder and then you'll need to make one final folder called `lang` inside of that folder. You'll have a folder structure looking like this: 
 
-![](https://i.imgur.com/HCHvsNy.png)
+![](https://i.imgur.com/Sq9sp1e.png)
 
 After you have the folder structure setup we are now going to make a file called `en_us.json` or have the file named to the language you have your game set to you can find all available language codes [here](https://minecraft.gamepedia.com/Language) under the **Available languages** section.
 
