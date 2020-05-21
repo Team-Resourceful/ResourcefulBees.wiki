@@ -89,7 +89,7 @@ This value is *optionally required.* This value must be either "true" or "false"
 
 This value is *optionally required.* This value is comma-separated and used in combination with the "spawn in world" value. This value can be expressed in a variety of ways and as such this value is used to determine the dimension a bee may spawn in as well. It is much easier to show examples of it's usage.
 
-*Note:* You can use either biome type tags or specific biomes, you cannot use both simultaneously.
+*Note:* You can use either [biome type tags](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Biome-Tags) or specific biomes, you cannot use both simultaneously.
 
 This example will let the bee spawn in any nether biome.<br>
 ```json
