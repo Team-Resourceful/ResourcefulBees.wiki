@@ -9,3 +9,5 @@
 📚[Language Files](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Language-Files)
 
 🌲[Biome Tags](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Biome-Tags)
+
+🎨[Optional Color Names](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Optional-Colors-Names)
