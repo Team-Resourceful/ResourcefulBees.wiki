@@ -12,7 +12,7 @@ A bee's **type** and **name** are used interchangeably. This information is dete
 
 ## **Color** (Required)
 
-The color value for the bee is a required value. This value can be expressed in multiple ways but is encoded in the .json as a string. It can be expressed as a hexadecimal value with, or without, preceding tags, an integer value, or a named color from the available list found here. The color value is used to determine the bee's "overlay" color, its comb color, and its comb block color.
+The color value for the bee is a required value. This value can be expressed in multiple ways but is encoded in the .json as a string. It can be expressed as a hexadecimal value with, or without, preceding tags, an integer value, or a named color from the available list found [here.](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Optional-Colors-Names) The color value is used to determine the bee's "overlay" color, its comb color, and its comb block color.
 
 Below are some examples of color usage.
 
