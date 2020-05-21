@@ -27,6 +27,7 @@ Here are some other examples:
   "breedable":true,
   "parent1":"Ender",
   "parent2":"Coal"
+}
 ```
 **Bee with different centrifuge outputs & weightings**
 ```json
