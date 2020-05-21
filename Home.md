@@ -6,3 +6,4 @@ Here you will find information on how to customize your new bees. Below are link
 [How to create a new bee.](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Create-New-Bee)
 
 
+[Custom Bee Data Options Available](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Bee-Data)
