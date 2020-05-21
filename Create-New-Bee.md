@@ -23,7 +23,6 @@ Here are some other examples:
   "color": "#fc8403",
   "flower": "ALL",
   "mainOutput": "minecraft:shulker_shell",
-  "spawnInWorld": false,
   "breedable":true,
   "parent1":"Ender",
   "parent2":"Coal"
