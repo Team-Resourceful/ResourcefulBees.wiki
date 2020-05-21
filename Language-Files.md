@@ -2,7 +2,7 @@ When creating custom bees, your custom bees and all corresponding items and bloc
 ***
 First make sure you've loaded the mod once so that the necessary folders are created.
 Then go to the config directory and find the `resourcefulbees` folder and inside of there you will see 2 folders `bees` and `resources` you will need to go into the `resources` folder and you'll see a file called `pack.mcmeta` this file is needed for the loading of the language files if you do not see this file reload the mod to generate it.
-Now that you've located the resource folder you will need to make a folder inside of the resource folder called `assets` then you'll need to create another folder called `resourcefulbees` in that folder and after that you'll need to create one more folder called `lang` inside of that folder. You'll have a folder structure looking like this: 
+Now that you've located the resource folder you will need to make a folder inside of the resource folder called `assets` then you'll need to create another folder called `lang` inside of that folder. You'll have a folder structure looking like this: 
 
 ![](https://i.imgur.com/HCHvsNy.png)
 
