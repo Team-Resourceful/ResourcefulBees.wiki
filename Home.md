@@ -7,3 +7,8 @@ Here you will find information on how to customize your new bees. Below are link
 
 
 [Custom Bee Data Options Available](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Bee-Data)
+
+
+[How to create language files for your custom bees.](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Language-Files)
+
+
