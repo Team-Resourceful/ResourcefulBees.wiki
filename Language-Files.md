@@ -18,3 +18,17 @@ After you have made the language file corresponding to the language you're makin
 }
 ```
 Now just restart the game and you have made your custom bees, items and blocks have proper names.
+
+**NOTE** You do not need multiple lang files you only need one and just add new lines for each new bee so it would look like this: 
+```json
+{
+   "block.resourcefulbees.blaze_honeycomb_block": "Blaze Honeycomb Block",
+   "item.resourcefulbees.blaze_honeycomb": "Blaze Honeycomb",
+   "item.resourcefulbees.blaze_spawn_egg": "Blaze Bee Spawn Egg",
+   "entity.resourcefulbees.blaze_bee": "Blaze Bee",
+   "block.resourcefulbees.pig_honeycomb_block": "Pig Honeycomb Block",
+   "item.resourcefulbees.pig_honeycomb": "Pig Honeycomb",
+   "item.resourcefulbees.pig_spawn_egg": "Pig Bee Spawn Egg",
+   "entity.resourcefulbees.pig_bee": "Pig Bee"
+}
+```
