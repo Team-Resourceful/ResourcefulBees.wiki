@@ -58,7 +58,7 @@ Should you wish to provide your own bee textures, there are three different text
 The base layer texture is the texture used when you don't wish to have the bee colored. It also provides the eyes for the bee. When supplying your own custom texture, the texture file must be located in the `config\resourcefulbees\resources\assets\resourcefulbees\textures\entity` directory found in the mod pack's directory. In addition, *two textures* for each texture variant **must** be present: a normal texture and an angry texture. The angry texture file name must end with "_angry"
 
 For example:
-![Resourceful Bees Custom Texture Filename Example](https://imgur.com/2sypgCS)
+![Resourceful Bees Custom Texture Filename Example](https://i.imgur.com/2sypgCS.png)
 <br>
 
 The primary and secondary layer textures are the textures used for coloring the bee. If you would like to use different gray-scaled textures then the custom texture files must be located in the `config\resourcefulbees\resources\assets\resourcefulbees\textures\entity` directory found in the mod pack's directory.
