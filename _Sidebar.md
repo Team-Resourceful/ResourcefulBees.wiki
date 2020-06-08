@@ -9,3 +9,5 @@
 🌲[Biome Tags](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Biome-Tags)
 
 🎨[Optional Color Names](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Optional-Colors-Names)
+
+🖨[Datapack Centrifuge Recipe](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Centrifuge-Datapack-Recipe)
