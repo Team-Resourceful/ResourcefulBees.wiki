@@ -20,8 +20,22 @@
 | getMainInputCount()  |   |
 | setMainInputCount()  |   |
 | getMainOutputWeight()  |   |
-| setMainOutputWeight  |   |
+| setMainOutputWeight()  |   |
 | getSecondaryOutputWeight()  |   |
-|    |    |
-|    |    |
-|    |    |
+| setSecondaryOutputWeight()  |    |
+| getBottleOutputWeight()   |    |
+| setBottleOutputWeight()   |    |
+| getMutationOutput()   |    |
+| setMutationOutput()   |    |
+| getMutationInput()   |    |
+| setMutationInput()   |    |
+| getBiomeWhitelist()   |    |
+| setBiomeWhitelist()   |    |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
