@@ -44,11 +44,19 @@
 | isWitherBee()  |   |   |
 | isBlazeBee()  |   |   |
 | getMaxTimeInHive()  | int  |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| setMaxTimeInHive()  |   |   |
+| getBreedWeight()  |   |   |
+| setBreedWeight()  |   |   |
+| hasMutation()  |   |   |
+| setMutation()  |   |   |
+| getMutationType()  |   |   |
+| setMutationType()  |   |   |
+| getBaseLayerTexture()  |   |   |
+| setBaseLayerTexture()  |   |   |
+| getPrimaryColor()  |   |   |
+| setPrimaryColor()  |   |   |
+| getSecondaryColor()  |   |   |
+| setSecondaryColor()  |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
