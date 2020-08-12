@@ -1,4 +1,4 @@
-### These are a list of preset colors that you can use inthe color section when creating your bee.
+### These are a list of preset colors that you can use in the color section when creating your bee.
 
 ***
 
