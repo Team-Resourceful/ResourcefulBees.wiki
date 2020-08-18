@@ -27,7 +27,7 @@
 |spawnWeight|spawnInWorld|int|10|What is the likelihood of this bee spawning in the whitelisted biomes vs other bees whitelisted to the same biomes? Can be any positive number greater than 0|
 |mutationInput|none|String|none|What block will this bee mutate? Can use Tags|
 |mutationOutput|mutationInput|String|none|What will the input block mutate into?|
-|mutationCount|mutationInput|int|10|How many blocks can this bee mutate per trip to it's hive?|
+|mutationCount|mutationInput|int|10|How many blocks can this bee mutate per trip to its hive?|
 |isGlowing|none|boolean|false|Can this bee glow? Note: Emissive light only. Does not provide actual world lighting|
 |glowingColor|isGlowing|String|#ffffff|What color will this bee glow?|
 |isEnchanted|none|boolean|false|Gives the bee an enchantment appearance|
