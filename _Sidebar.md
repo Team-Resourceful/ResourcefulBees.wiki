@@ -1,13 +1,15 @@
-🏠[Home](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki)
+🏠[Home](https://github.com/Resourceful-Bees/ResourcefulBees/wiki)
 
-📝[Bee Data](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Bee-Data)
+📝[Bee Data](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Bee-Data)
 
-🆕[Create Bee](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Create-New-Bee)
+🆕[Create Bee](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Create-New-Bee)
 
-📚[Language Files](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Language-Files)
+📊[Bee Data](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Bee-Data-Table)
 
-🌲[Biome Tags](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Biome-Tags)
+📚[Language Files](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Language-Files)
 
-🎨[Optional Color Names](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Optional-Colors-Names)
+🌲[Biome Tags](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Biome-Tags)
 
-🖨[Datapack Centrifuge Recipe](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Centrifuge-Datapack-Recipe)
+🎨[Optional Color Names](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Optional-Colors-Names)
+
+🖨[Datapack Centrifuge Recipe](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Centrifuge-Datapack-Recipe)
