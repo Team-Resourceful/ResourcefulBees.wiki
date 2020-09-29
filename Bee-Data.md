@@ -14,7 +14,7 @@ A bee's **type** and **name** are used interchangeably. This information is dete
 
 ## **Honeycomb Color** (Optionally Required)
 
-The color value for the honeycomb is only a required value when the bee has a centrifuge output. This value can be expressed in multiple ways but is encoded in the .json as a string. It can be expressed as a hexadecimal value with, or without, preceding tags, an integer value, or a named color from the available list found [here.](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Optional-Colors-Names) The color value is used to determine the bee's honeycomb color and honeycomb block color.
+The color value for the honeycomb is only a required value when the bee has a centrifuge output. This value can be expressed in multiple ways but is encoded in the .json as a string. It can be expressed as a hexadecimal value with, or without, preceding tags, an integer value, or a named color from the available list found [here.](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Optional-Colors-Names) The color value is used to determine the bee's honeycomb color and honeycomb block color.
 
 Below are some examples of color usage.
 
@@ -29,7 +29,7 @@ Below are some examples of color usage.
 
 ## **Primary Color && Secondary Color** (Optionally Required)
 
-The primary and secondary color values are required only when you want the bee to be colored using the boolean value `isBeeColored`. These values can be expressed in multiple ways but are encoded in the .json as strings. They can be expressed as a hexadecimal value with, or without, preceding tags, an integer value, or a named color from the available list found [here.](https://github.com/Dungeon-Derps-Development/ResourcefulBees/wiki/Optional-Colors-Names) The color values are used to colorize the primary layer and secondary layer textures for the bee. 
+The primary and secondary color values are required only when you want the bee to be colored using the boolean value `isBeeColored`. These values can be expressed in multiple ways but are encoded in the .json as strings. They can be expressed as a hexadecimal value with, or without, preceding tags, an integer value, or a named color from the available list found [here.](https://github.com/Resourceful-Bees/ResourcefulBees/wiki/Optional-Colors-Names) The color values are used to colorize the primary layer and secondary layer textures for the bee. 
 
 Below are some examples of color usage.
 
